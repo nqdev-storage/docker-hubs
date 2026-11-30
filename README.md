@@ -4,7 +4,7 @@ Tập hợp Docker image + compose tự dựng cho các công cụ AI coding, pu
 
 | Image | Mục đích | Version | Port host → container | Chi tiết |
 |---|---|---|---|---|
-| [`opencode`](opencode/) | [OpenCode](https://opencode.ai) server/web UI, thêm Python, Node.js, Chromium, Git và MCP Playwright | `2.4.1` | `10026 → 4096` | [opencode/README.md](opencode/README.md) |
+| [`opencode`](opencode/) | [OpenCode](https://opencode.ai) server/web UI, thêm Python, Node.js, Chromium, Git và MCP Playwright | `2.4.3` | `10026 → 4096` | [opencode/README.md](opencode/README.md) |
 | [`playwright-mcp`](playwright-mcp/) | MCP server Playwright độc lập (browser automation qua HTTP) | `1.40.0` | `40001 → 8931` | [playwright-mcp/README.md](playwright-mcp/README.md) |
 | [`claude-rc`](claude-rc/) | Claude Code Remote Control (`claude remote-control`), điều khiển từ claude.ai/code hoặc app Claude | `2.1.332` | Không publish port (chỉ cần outbound 443) | [claude-rc/README.md](claude-rc/README.md) |
 
