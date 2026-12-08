@@ -2,7 +2,7 @@
 # https://github.com/anomalyco/opencode/pkgs/container/opencode
 # FROM ghcr.io/anomalyco/opencode:1.17.18
 # FROM ghcr.io/anomalyco/opencode:1.18.33
-FROM ghcr.io/anomalyco/opencode:2.4.3
+FROM ghcr.io/anomalyco/opencode:2.4.5
 
 ARG IMAGE_VERSION
 LABEL version="${IMAGE_VERSION}" \
