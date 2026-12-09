@@ -67,6 +67,14 @@ File `/root/.config/opencode/mcp.json` được ghi lúc build:
 |-----|------|------|---------|
 | `playwright` | local, `enabled: true` | `npx -y @playwright/mcp@latest --browser=chromium --headless --caps=network,storage,testing,vision,devtools` | Điều khiển Chromium trong container. Package được `npx` tải **khi chạy lần đầu** (cần internet) |
 
+### RTK (Rust Token Killer)
+
+Image cài sẵn binary `rtk` (v1.3.0, `ARG RTK_VERSION`) tại `/usr/local/bin/rtk`. Plugin OpenCode **chưa** được bật vì `./data/oc-config` được mount đè `/root/.config/opencode`. Chạy 1 lần sau khi khởi động container (plugin lưu vào `data/oc-config/plugins/rtk.ts`), rồi restart container:
+
+```bash
+docker exec opencode-10026 rtk init -g --opencode
+```
+
 ### Biến môi trường được set sẵn trong image
 
 | Biến | Giá trị | Ý nghĩa |

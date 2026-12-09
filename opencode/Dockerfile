@@ -37,6 +37,14 @@ RUN apk update && \
 # đảm bảo shell tồn tại
 RUN ln -sf /bin/bash /bin/sh
 
+# Cài RTK (Rust Token Killer) - bản musl cho Alpine; pin version để build lặp lại được
+# [nqdev] Chỉ cài binary: compose mount ./data/oc-config đè /root/.config/opencode nên plugin phải init lúc runtime (xem README)
+ARG RTK_VERSION=1.3.0
+RUN ARCH="$(uname -m)" && \
+  curl -fsSL "https://github.com/rtk-ai/rtk/releases/download/v${RTK_VERSION}/rtk-${ARCH}-unknown-linux-musl.tar.gz" \
+  | tar -xz -C /usr/local/bin rtk && \
+  rtk --version
+
 # Cài Playwright MCP globally (optional nhưng giúp cache nhanh hơn)
 # RUN npm install -g @playwright/mcp@latest
 
